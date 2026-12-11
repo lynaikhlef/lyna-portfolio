@@ -1,0 +1,630 @@
+/* Style général du portfolio */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F7FF;
+    color: #171B38;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #5145CD;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+a {
+    color: #5145CD;
+    text-decoration: none;
+} 
+/* En-tête et menu de navigation */
+
+header {
+    background-color: #5145CD;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    color: white;
+    font-size: 26px;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #00D4C8;
+}
+/* Section Accueil */
+
+#accueil {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #F5F7FF, #E1E6FF);
+    min-height: 500px;
+}
+
+.texte-accueil {
+    flex: 1;
+}
+
+#accueil h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+#accueil h3 {
+    font-size: 23px;
+}
+
+#accueil p {
+    font-size: 18px;
+}
+
+/* Photo personnelle */
+
+.photo-profil {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #00D4C8;
+    box-shadow: 10px 10px 0 #5145CD;
+}
+
+/* Bouton */
+
+.bouton {
+    display: inline-block;
+    background-color: #00D4C8;
+    color: #171B38;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.bouton:hover,
+.bouton:focus {
+    background-color: #5145CD;
+    color: white;
+}
+/* Section À propos */
+
+#a-propos {
+    background-color: #F5F7FF;
+    text-align: center;
+}
+
+#a-propos h2 {
+    margin-bottom: 30px;
+}
+
+#a-propos h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #00D4C8;
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+#a-propos p {
+    max-width: 850px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+/* Section Compétences */
+
+#competences {
+    background-color: #E1E6FF;
+    text-align: center;
+}
+
+.liste-competences {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.competence {
+    background-color: #FFFFFF;
+    color: #5145CD;
+    padding: 25px;
+    border-radius: 12px;
+    border-bottom: 4px solid #00D4C8;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.competence:hover {
+    background-color: #5145CD;
+    color: white;
+    transform: translateY(-5px);
+}
+/* Section Projets */
+
+#projets {
+    background-color: #F5F7FF;
+    text-align: center;
+}
+
+.liste-projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.projet {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 5px solid #00D4C8;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.projet h3 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.projet:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.categorie {
+    display: inline-block;
+    background-color: #E1E6FF;
+    color: #5145CD;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+/* Section Contact */
+
+#contact {
+    background-color: #E1E6FF;
+    text-align: center;
+}
+
+#formulaire-contact {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formulaire-contact label {
+    color: #5145CD;
+    font-weight: bold;
+}
+
+#formulaire-contact input,
+#formulaire-contact textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #5145CD;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+#formulaire-contact input:focus,
+#formulaire-contact textarea:focus {
+    outline: 2px solid #5145CD;
+    border-color: #00D4C8;
+}
+
+#formulaire-contact textarea {
+    resize: vertical;
+}
+
+#formulaire-contact button {
+    background-color: #00D4C8;
+    color: #171B38;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#formulaire-contact button:hover,
+#formulaire-contact button:focus {
+    background-color: #5145CD;
+    color: white;
+}
+
+#confirmation {
+    text-align: center;
+    font-weight: bold;
+}
+/* Pied de page */
+
+footer {
+    background-color: #5145CD;
+    color: white;
+    text-align: center;
+    padding: 30px 8%;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    color: #00D4C8;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+footer a:hover,
+footer a:focus {
+    color: white;
+    text-decoration: underline;
+}
+/* Adaptation aux téléphones et tablettes */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    #accueil {
+        flex-direction: column;
+        text-align: center;
+        min-height: auto;
+    }
+
+    #accueil h2 {
+        font-size: 30px;
+    }
+
+    #accueil h3 {
+        font-size: 20px;
+    }
+
+    .photo-profil {
+        width: 200px;
+        height: 200px;
+    }
+
+    .liste-competences {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .liste-projets {
+        grid-template-columns: 1fr;
+    }
+
+    #formulaire-contact {
+        padding: 20px;
+    }
+}
+
+/* Adaptation aux petits téléphones */
+
+@media (max-width: 480px) {
+
+    .liste-competences {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    #contact a {
+        overflow-wrap: anywhere;
+    }
+}
+/* Filtre des projets */
+
+#filtre-projets {
+    padding: 12px;
+    margin: 15px;
+    max-width: 100%;
+    border: 2px solid #5145CD;
+    border-radius: 8px;
+    background-color: white;
+    color: #5145CD;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#filtre-projets:focus {
+    outline: 2px solid #5145CD;
+    border-color: #00D4C8;
+}
+/* Icônes des catégories de compétences */
+
+.icone-categorie {
+    width: 26px;
+    height: 26px;
+    fill: none;
+    stroke: #5145CD;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+#competences h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+/* Complémentarité entre pharmacologie et informatique */
+
+.double-parcours {
+    max-width: 1000px;
+    margin: 45px auto 0;
+}
+
+.domaines {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.domaine {
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.pharmacologie {
+    background-color: #E1E6FF;
+}
+
+.informatique {
+    background-color: #5145CD;
+    color: white;
+}
+
+.informatique h3 {
+    color: white;
+}
+
+.informatique .icone-categorie {
+    stroke: white;
+}
+
+.domaine .icone-categorie {
+    width: 36px;
+    height: 36px;
+}
+
+#a-propos .domaine p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.liaison {
+    font-size: 36px;
+    color: #5145CD;
+    margin: 15px 0;
+}
+
+.innovation {
+    background-color: white;
+    border: 2px solid #00D4C8;
+}
+
+/* Adaptation aux téléphones */
+
+@media (max-width: 768px) {
+    .domaines {
+        grid-template-columns: 1fr;
+    }
+
+    .domaine {
+        padding: 20px;
+    }
+}
+/* Style du filtre des compétences */
+
+#filtre-competences {
+    background-color: white;
+    color: #5145CD;
+    border: 2px solid #5145CD;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+#filtre-competences:hover {
+    background-color: #E1E6FF;
+}
+
+#filtre-competences:focus {
+    outline: 2px solid #5145CD;
+}
+/* Catégories déroulantes des compétences */
+
+.groupe-competences {
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    border: 1px solid #C8C5F0;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.groupe-competences summary {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px;
+    cursor: pointer;
+    text-align: left;
+    color: #5145CD;
+    font-weight: bold;
+    font-size: 18px;
+    list-style: none;
+    transition: 0.3s;
+}
+
+.groupe-competences summary::-webkit-details-marker {
+    display: none;
+}
+
+.groupe-competences summary:hover {
+    background-color: #F5F7FF;
+}
+
+.groupe-competences summary:focus-visible {
+    outline: 2px solid #5145CD;
+    outline-offset: -4px;
+}
+
+.titre-categorie {
+    flex: 1;
+}
+
+.titre-categorie small {
+    display: block;
+    color: #171B38;
+    font-size: 13px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.groupe-competences summary::after {
+    content: "⌄";
+    font-size: 25px;
+}
+
+.groupe-competences[open] summary::after {
+    content: "⌃";
+}
+
+.groupe-competences .liste-competences {
+    background-color: #F5F7FF;
+    padding: 20px;
+    margin: 0;
+    border-top: 1px solid #E1E6FF;
+}
+
+.groupe-competences .competence {
+    border: 1px solid #E1E6FF;
+    padding: 15px;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    .groupe-competences summary {
+        padding: 15px;
+        font-size: 16px;
+        gap: 10px;
+    }
+}
+/* Réduction de la carte Sciences de la santé */
+
+.innovation {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #00D4C8;
+    border-radius: 12px;
+}
+
+.innovation h3 {
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+#a-propos .innovation p {
+    font-size: 15px;
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.innovation .icone-categorie {
+    width: 28px;
+    height: 28px;
+}
+
+.liaison {
+    font-size: 28px;
+    margin: 10px 0;
+}

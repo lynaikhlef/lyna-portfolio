@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Lyna</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>Lyna Ikhlef</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="accueil">
+    <div class="texte-accueil">
+
+        <p class="accroche">Science • Technologie • Innovation</p>
+
+        <h2>Bonjour, je suis Lyna Ikhlef</h2>
+
+        <h3>À la croisée de la pharmacologie et de l'informatique</h3>
+
+        <p>
+            Un parcours scientifique, une ambition technologique.
+            Bienvenue dans mon univers, où les sciences de la santé
+            rencontrent la programmation et les nouvelles technologies.
+            Découvrez mon parcours, mes compétences et mes réalisations.
+        </p>
+
+        <a href="#projets" class="bouton">Découvrir mes projets</a>
+
+    </div>
+
+    <img src="assets/photo.jpg" alt="Portrait de Lyna Ikhlef" class="photo-profil">
+
+</section>
+    <section id="a-propos">
+    <h2>À propos de moi</h2>
+
+    <p>
+        Je suis étudiante en informatique au collège La Cité à Ottawa.
+        Issue du domaine de la pharmacologie, j'ai développé un esprit
+        d'analyse, une rigueur scientifique et un intérêt pour
+        les nouvelles technologies.
+    </p>
+
+    <p>
+        Je souhaite allier mes connaissances scientifiques à mes
+        compétences informatiques afin de contribuer au développement
+        de solutions numériques innovantes, notamment dans le
+        domaine de la santé.
+    </p>
+    <div class="double-parcours">
+
+    <h3>La complémentarité de mes deux domaines</h3>
+
+    <p class="lien-domaines">
+    L'informatique occupe aujourd'hui une place essentielle
+    dans les sciences de la santé, notamment dans l'analyse
+    des données, l'automatisation et la recherche pharmaceutique.
+    Mon parcours en pharmacologie et ma formation en programmation
+    me permettent d'allier ces deux domaines afin de contribuer
+    à l'innovation technologique au service de la santé.
+</p>
+
+    <div class="domaines">
+
+        <div class="domaine pharmacologie">
+
+            <svg class="icone-categorie" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 3h6M10 3v7L4 19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2l-6-9V3"/>
+                <path d="M7 15h10"/>
+            </svg>
+
+            <h3>Pharmacologie</h3>
+            <p>Connaissances scientifiques</p>
+            <p>Analyse et rigueur</p>
+            <p>Recherche scientifique</p>
+        </div>
+
+        <div class="domaine informatique">
+
+            <svg class="icone-categorie" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="13" rx="2"/>
+                <path d="M12 16v5M8 21h8"/>
+            </svg>
+
+            <h3>Informatique</h3>
+            <p>Programmation</p>
+            <p>Bases de données</p>
+            <p>Technologies numériques</p>
+        </div>
+
+    </div>
+
+    <div class="liaison" aria-hidden="true">↓</div>
+
+    <div class="domaine innovation">
+
+        <svg class="icone-categorie" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 8c0-5-6-7-8-2C10 1 4 3 4 8c0 5 8 11 8 11s8-6 8-11z"/>
+            <path d="M4 11h4l2-3 3 6 2-3h5"/>
+        </svg>
+
+        <h3>Sciences de la santé et technologies</h3>
+
+        <p>Mes domaines d'intérêt</p>
+        <p>Informatique de la santé</p>
+        <p>Gestion des données scientifiques et médicales</p>
+        <p>Numérisation du secteur pharmaceutique</p>
+        <p>Développement de solutions numériques</p>
+
+    </div>
+
+</div>
+
+</section>
+<section id="competences">
+    <h2>Mes compétences</h2>
+
+    <p>
+        Des compétences scientifiques et informatiques
+        qui se complètent au service de l'innovation.
+    </p>
+
+    <label for="filtre-competences">Filtrer par catégorie :</label>
+
+    <select id="filtre-competences">
+        <option value="tous">Toutes les compétences</option>
+        <option value="informatique">Compétences informatiques</option>
+        <option value="scientifique">Compétences scientifiques</option>
+        <option value="transversale">Compétences transversales</option>
+    </select>
+
+    <!-- Compétences informatiques -->
+
+    <details class="groupe-competences" data-categorie="informatique">
+        <summary>
+            <svg class="icone-categorie" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="3" width="16" height="13" rx="2"/>
+                <path d="M2 20h20M4 16l-2 4M20 16l2 4"/>
+            </svg>
+
+            <span class="titre-categorie">
+                Compétences informatiques
+                <small>9 compétences</small>
+            </span>
+        </summary>
+
+        <div class="liste-competences">
+            <div class="competence">HTML</div>
+            <div class="competence">CSS</div>
+            <div class="competence">Java</div>
+            <div class="competence">Kotlin</div>
+            <div class="competence">SQL Server</div>
+            <div class="competence">Git et GitHub</div>
+            <div class="competence">Linux</div>
+            <div class="competence">Visual Studio Code</div>
+            <div class="competence">Android Studio</div>
+        </div>
+    </details>
+
+    <!-- Compétences scientifiques -->
+
+    <details class="groupe-competences" data-categorie="scientifique">
+        <summary>
+            <svg class="icone-categorie" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 3h6M10 3v7L4 19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2l-6-9V3"/>
+                <path d="M7 15h10"/>
+            </svg>
+
+            <span class="titre-categorie">
+                Compétences scientifiques
+                <small>5 compétences</small>
+            </span>
+        </summary>
+
+        <div class="liste-competences">
+            <div class="competence">Pharmacologie</div>
+            <div class="competence">Analyse scientifique</div>
+            <div class="competence">Recherche documentaire</div>
+            <div class="competence">Analyse et interprétation des données</div>
+            <div class="competence">Respect des protocoles</div>
+        </div>
+    </details>
+
+    <!-- Compétences transversales -->
+
+    <details class="groupe-competences" data-categorie="transversale">
+        <summary>
+            <svg class="icone-categorie" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="6" r="3"/>
+                <circle cx="5" cy="17" r="3"/>
+                <circle cx="19" cy="17" r="3"/>
+                <path d="M12 9v3M5 14v-2h14v2"/>
+            </svg>
+
+            <span class="titre-categorie">
+                Compétences transversales
+                <small>6 compétences</small>
+            </span>
+        </summary>
+
+        <div class="liste-competences">
+            <div class="competence">Esprit d'analyse</div>
+            <div class="competence">Résolution de problèmes</div>
+            <div class="competence">Sens de l'organisation</div>
+            <div class="competence">Apprentissage continu</div>
+            <div class="competence">Travail en équipe</div>
+            <div class="competence">Communication</div>
+        </div>
+    </details>
+</section>
+
+<section id="projets">
+    <h2>Mes projets</h2>
+
+    <p>
+        Découvrez quelques projets que j'ai réalisés
+        au cours de ma formation en informatique.
+    </p>
+<label for="filtre-projets">Filtrer par catégorie :</label>
+
+<select id="filtre-projets">
+    <option value="tous">Tous les projets</option>
+    <option value="Kotlin / Android Studio">Développement mobile</option>
+    <option value="SQL Server">Base de données</option>
+    <option value="Git / GitHub">Versionnage</option>
+    <option value="Linux / Bash">Système Linux</option>
+</select>
+    <div class="liste-projets">
+
+        <article class="projet">
+            <h3>Application de gestion des étudiants</h3>
+            <p>
+                Développement d'une application Android permettant
+                d'ajouter et de supprimer des étudiants dans une liste.
+            </p>
+            <span class="categorie">Kotlin / Android Studio</span>
+        </article>
+
+        <article class="projet">
+            <h3>Gestion d'une base de données</h3>
+            <p>
+                Création de bases de données, de tables,
+                de relations et de requêtes SQL.
+            </p>
+            <span class="categorie">SQL Server</span>
+        </article>
+
+        <article class="projet">
+            <h3>Gestion de projets avec Git</h3>
+            <p>
+                Utilisation de Git pour suivre les modifications
+                du code, effectuer des commits et gérer
+                des dépôts sur GitHub.
+            </p>
+            <span class="categorie">Git / GitHub</span>
+        </article>
+
+        <article class="projet">
+            <h3>Gestion d'un système Linux</h3>
+            <p>
+                Manipulation des commandes Linux, gestion
+                des fichiers, des utilisateurs et des permissions.
+            </p>
+            <span class="categorie">Linux / Bash</span>
+        </article>
+
+    </div>
+</section>
+<section id="contact">
+    <h2>Contactez-moi</h2>
+
+    <p>
+        Vous souhaitez échanger avec moi ou en savoir plus
+        sur mon parcours ? N'hésitez pas à me contacter.
+    </p>
+
+    <p>
+        Courriel :
+        <a href="mailto:lyna.ikh1999@email.com">lyna.ikh1999@email.com</a>
+    </p>
+
+    <form id="formulaire-contact" novalidate>
+
+        <label for="nom">Nom complet</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="courriel">Courriel</label>
+        <input type="email" id="courriel" name="courriel" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Envoyer</button>
+
+        <p id="confirmation" aria-live="polite"></p>
+
+    </form>
+</section>
+
+</main>
+<footer>
+    <p>© 2026 Lyna Ikhlef - Tous droits réservés.</p>
+
+    <p>Portfolio réalisé avec HTML, CSS et JavaScript.</p>
+
+    <a href="https://github.com/lynaikhlef" target="_blank" rel="noopener">
+        Mon GitHub
+    </a>
+</footer>
+</body>
+</html>
