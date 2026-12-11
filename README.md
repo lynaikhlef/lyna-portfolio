@@ -46,9 +46,11 @@ aucun courriel réel n'est envoyé.
 2. Ouvrir le dossier dans Visual Studio Code.
 3. Ouvrir le fichier index.html avec Live Server.
 
+
 ## Site en ligne
 
-Lien GitHub Pages : à compléter après publication.
+- Portfolio : https://lynaikhlef.github.io/lyna-portfolio/
+- Dépôt GitHub : https://github.com/lynaikhlef/lyna-portfolio
 
 ## Utilisation de l'intelligence artificielle
 
